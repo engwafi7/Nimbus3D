@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Id": "com.engx.nimbus3d",
+    "Name": "Nimbus 3D",
+    "Description": "Living Weather \u2014 animated 3D current weather and temperature",
+    "Icon": "weather-clear",
+    "Version": "2.2",
+    "License": "GPL-3.0-or-later",
+    "Authors": [
+      {
+        "Name": "engx",
+        "WebAddress": "https://ko-fi.com/engwafi"
+      }
+    ],
+    "Category": "Environment and Weather",
+    "Website": "https://ko-fi.com/engwafi"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
